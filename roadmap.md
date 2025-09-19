@@ -31,7 +31,7 @@ redirect_from:
 
 - [ ] Share with Practitioner (PDF/Web Export)
 - [ ] Record Search
-- [ ] Practitioner Address Book
+- [x] Practitioner Address Book ✅ 2025-08-27 - Thanks [Live Value](https://lifevalue.com/)
 - [x] VA Health Support ✅ 2024-06-20
 - [x] Installation IDs ✅ 2024-02-10
 - [ ] Hardening Guide
@@ -51,7 +51,7 @@ redirect_from:
 
 - [ ] Delegated Access
 - [ ] Document Scanning & Processing (OCR)
-- [ ] Mobile Applications
+- [x] Mobile Applications ✅ 2025-09-02 - Thanks [Live Value](https://lifevalue.com/) , [HealthWallet.me](https://healthwallet.me/)
 - [ ] TBD
 ### Q4 - 2024
 
